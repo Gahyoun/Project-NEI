@@ -46,3 +46,5 @@
 |[46](https://gahyoun.github.io/Project-NEI/presentations/seminar-v3.1.html#46)|B|11 s|[p46.mp4](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p46-mp4)|[p46.gif](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p46-gif)|
 |[48](https://gahyoun.github.io/Project-NEI/presentations/seminar-v3.1.html#48)|B|10 s|[p48.mp4](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p48-mp4)|[p48.gif](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p48-gif)|
 |[49](https://gahyoun.github.io/Project-NEI/presentations/seminar-v3.1.html#49)|B|12 s|[p49.mp4](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p49-mp4)|[p49.gif](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p49-gif)|
+
+[Type C · 30분 세미나](https://gahyoun.github.io/Project-NEI/presentations/typec-v3.1.html#1) · [발표자 모드](https://gahyoun.github.io/Project-NEI/presentations/typec-v3.1.html?presenter=1#1) · [오프라인 HTML 저장](https://gahyoun.github.io/Project-NEI/presentation.html#v31-nei-typec)
