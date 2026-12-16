@@ -2,7 +2,7 @@
 
 [세미나](https://gahyoun.github.io/Project-NEI/presentations/typec-v3.1.html#1) · [발표자 모드](https://gahyoun.github.io/Project-NEI/presentations/typec-v3.1.html?presenter=1#1) · [오프라인 HTML 저장](https://gahyoun.github.io/Project-NEI/presentation.html#v31-nei-typec) · [제목별 영상 목록](https://gahyoun.github.io/Project-NEI/presentation.html#tc-media-list)
 
-전체 28쪽 중 애니메이션이 있는 15쪽입니다. 사이트 잠금을 해제하면 해당 쪽의 저장 버튼으로 이동합니다. 버튼을 눌러 MP4 또는 GIF를 저장하세요.
+전체 28쪽 중 애니메이션이 있는 16쪽입니다. 사이트 잠금을 해제하면 해당 쪽의 저장 버튼으로 이동합니다. 버튼을 눌러 MP4 또는 GIF를 저장하세요.
 
 |쪽|재생 시간|영상 · MP4|반복 · GIF|
 |--:|--:|:--|:--|
@@ -20,4 +20,5 @@
 |[18](https://gahyoun.github.io/Project-NEI/presentations/typec-v3.1.html#18)|11 s|[p18.mp4](https://gahyoun.github.io/Project-NEI/presentation.html#tc-p18-mp4)|[p18.gif](https://gahyoun.github.io/Project-NEI/presentation.html#tc-p18-gif)|
 |[20](https://gahyoun.github.io/Project-NEI/presentations/typec-v3.1.html#20)|16 s|[p20.mp4](https://gahyoun.github.io/Project-NEI/presentation.html#tc-p20-mp4)|[p20.gif](https://gahyoun.github.io/Project-NEI/presentation.html#tc-p20-gif)|
 |[22](https://gahyoun.github.io/Project-NEI/presentations/typec-v3.1.html#22)|14 s|[p22.mp4](https://gahyoun.github.io/Project-NEI/presentation.html#tc-p22-mp4)|[p22.gif](https://gahyoun.github.io/Project-NEI/presentation.html#tc-p22-gif)|
+|[25](https://gahyoun.github.io/Project-NEI/presentations/typec-v3.1.html#25)|14 s|[p25.mp4](https://gahyoun.github.io/Project-NEI/presentation.html#tc-p25-mp4)|[p25.gif](https://gahyoun.github.io/Project-NEI/presentation.html#tc-p25-gif)|
 |[28](https://gahyoun.github.io/Project-NEI/presentations/typec-v3.1.html#28)|12 s|[p28.mp4](https://gahyoun.github.io/Project-NEI/presentation.html#tc-p28-mp4)|[p28.gif](https://gahyoun.github.io/Project-NEI/presentation.html#tc-p28-gif)|
