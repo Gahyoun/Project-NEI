@@ -6,7 +6,7 @@
 
 [5쪽 단독 실행](https://gahyoun.github.io/Project-NEI/presentations/quench-v3.1.html) · [오프라인 HTML 저장](https://gahyoun.github.io/Project-NEI/presentation.html#v3-nei-seminar) · [제목별 영상 목록](https://gahyoun.github.io/Project-NEI/presentation.html#v3-media-list)
 
-50분 세미나에서 애니메이션이 있는 34개 슬라이드입니다. Type A는 1–17쪽, Type B는 18–50쪽입니다.
+50분 세미나에서 애니메이션이 있는 35개 슬라이드입니다. Type A는 1–17쪽, Type B는 18–50쪽입니다.
 
 아래 링크를 열고 사이트 잠금을 해제하면 해당 쪽의 저장 버튼으로 이동합니다. MP4는 20 fps, GIF는 10 fps로 재생됩니다.
 
@@ -20,6 +20,7 @@
 |[06](https://gahyoun.github.io/Project-NEI/presentations/seminar-v3.1.html#6)|A|16 s|[p06.mp4](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p06-mp4)|[p06.gif](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p06-gif)|
 |[07](https://gahyoun.github.io/Project-NEI/presentations/seminar-v3.1.html#7)|A|14 s|[p07.mp4](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p07-mp4)|[p07.gif](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p07-gif)|
 |[08](https://gahyoun.github.io/Project-NEI/presentations/seminar-v3.1.html#8)|A|12 s|[p08.mp4](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p08-mp4)|[p08.gif](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p08-gif)|
+|[12](https://gahyoun.github.io/Project-NEI/presentations/seminar-v3.1.html#12)|A|14 s|[p12.mp4](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p12-mp4)|[p12.gif](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p12-gif)|
 |[18](https://gahyoun.github.io/Project-NEI/presentations/seminar-v3.1.html#18)|B|12 s|[p18.mp4](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p18-mp4)|[p18.gif](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p18-gif)|
 |[19](https://gahyoun.github.io/Project-NEI/presentations/seminar-v3.1.html#19)|B|9 s|[p19.mp4](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p19-mp4)|[p19.gif](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p19-gif)|
 |[20](https://gahyoun.github.io/Project-NEI/presentations/seminar-v3.1.html#20)|B|9 s|[p20.mp4](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p20-mp4)|[p20.gif](https://gahyoun.github.io/Project-NEI/presentation.html#v3-p20-gif)|
